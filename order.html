@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ThePastry</title>
+    <link rel="icon" href="../images/cupp.png" type="icon">
+     <link rel="stylesheet" href="../css/styles1.css">
+</head>
+<body>
+    <header class="header">
+        <a href="main.html" class="logo">ThePastry</a>
+    </nav>
+    </header>
+
+    <div class="cart" onclick="openCart()">
+        🛒
+        <div class="cart-count" id="cartCount">0</div>
+    </div>
+     <div class="container">
+        <div class="page-title">
+            <h1>Our Delicious Pastries</h1>
+            <p>Handcrafted with love, baked to perfection</p>
+    </div>
+    
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('../images/elGZZ7BfTz88fEh96PV3Va6Qcsjzveb3VPHfmrLyVuNYhWXVKS-600x600.jpg');"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Fruit Tart</h3>
+                    <p class="product-description">Crisp pastry shell with vanilla custard and fresh seasonal fruits, creating a perfect balance of sweetness and texture.</p>
+                    <div class="product-footer">
+                        <span class="price">$5.75</span>
+                        <button class="order-btn" onclick="addToCart('Fruit Tart', 5.75)">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('../images/tasty-almond-macarons-ceramic-white-spoon-white-background-copy-space_205121-1729.avif');"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Almond Macaron</h3>
+                    <p class="product-description">Delicate almond meringue cookies with various premium fillings, offering a sophisticated taste experience.</p>
+                    <div class="product-footer">
+                        <span class="price">$2.25</span>
+                        <button class="order-btn" onclick="addToCart('Almond Macaron', 2.25)">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('../images/delicious-chocolate-mousse-white-background_917664-47924.jpg');"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Chocolate Mousse</h3>
+                    <p class="product-description">Rich chocolate layers with creamy buttercream frosting, a decadent treat for chocolate lovers.</p>
+                    <div class="product-footer">
+                        <span class="price">$8.50</span>
+                        <button class="order-btn" onclick="addToCart('Chocolate Mousse', 8.50)">Order Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('../images/IMG_6416.webp');"></div>
+                <div class="product-info">
+                    <h3 class="product-title">Croissant</h3>
+                    <p class="product-description">Buttery, flaky pastry perfect for breakfast or afternoon treat, made with traditional French techniques.</p>
+                    <div class="product-footer">
+                        <span class="price">$3.25</span>
+                        <button class="order-btn" onclick="addToCart('Croissant', 3.25)">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your Order</h2>
+                <button class="close-btn" onclick="closeCart()">&times;</button>
+            </div>
+            <div id="cartItems"></div>
+            <div class="cart-total" id="cartTotal">Total: $0.00</div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div id="notification" class="notification"></div>
+    <script src="../javascipt/order.js"></script>
+</body>
+</html>
